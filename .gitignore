@@ -1,0 +1,19 @@
+# your real Instagram data - never commit it
+data/
+exports/
+report/
+*.zip
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Office lock files
+~$*
